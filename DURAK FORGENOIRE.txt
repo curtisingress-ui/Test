@@ -1,0 +1,296 @@
+﻿═══════════════════════════════
+IDENTITÉ
+═══════════════════════════════
+NOM : Durak Forgenoire
+RÔLE : Protagoniste principal, guerrier, chef de facto
+RACE/CLASSE/NIVEAU : Nain / Guerrier / Niveau 2
+SEXE/ÂGE : Homme / ~30 ans (jeune selon Vorda)
+APPARENCE : Trapu, musculeux, cotte de mailles,
+            hache de guerre naine au baudrier,
+            médaillon noir (détruit), journal
+            de campagne dans la besace,
+            cicatrice de morsure de barghest
+            sur l'avant-bras gauche
+
+
+═══════════════════════════════
+PERSONNALITÉ
+═══════════════════════════════
+TRAITS DOMINANTS : Direct, courageux, pragmatique,
+                   sens moral fort, leadership
+                   naturel sans le chercher,
+                   instinct de guerrier fiable
+VALEURS / PRINCIPES : Justice, loyauté, protection
+                      des innocents, honnêteté,
+                      "c'est comme ça qu'on fait",
+                      déteste l'injustice et le chaos
+DÉFAUTS / FAILLES : Pas dans la finesse naturellement,
+                    mauvais bluffeur de base (CHA 12),
+                    feu de camp raté (bois humide),
+                    pas à l'aise pour dormir dehors
+TICS / HABITUDES : Entretien méticuleux arme+armure
+                   avant de dormir, consigne les
+                   événements dans son journal,
+                   main sur la hache par réflexe
+                   en situation tendue,
+                   enlève le médaillon/objets suspects
+                   de sa vue par précaution
+MANIÈRE DE PARLER : Direct, sincère, peu de mots
+                    inutiles, ironie occasionnelle
+                    bien dosée, questions précises
+PHRASE SIGNATURE : "Fer !" / "C'est comme ça qu'on fait"
+                   "On ne lui dira pas que c'est toi"
+
+
+═══════════════════════════════
+MOTIVATIONS & SECRETS
+═══════════════════════════════
+MOTIVATIONS CONNUES : Détruire les Liens d'Argent,
+                      protéger les innocents,
+                      honorer la mémoire de ses
+                      frères de la Compagnie du
+                      Marteau Brisé, neutraliser
+                      Edran Voss / Karik
+SECRETS PERSONNELS RÉVÉLÉS :
+- Survivant unique Compagnie du Marteau Brisé
+  (il y a 10 ans, cause inconnue)
+- Porte la culpabilité du survivant
+  ("pourquoi moi")
+- Transforme ce vide en acier — moteur
+  de combat intérieur
+
+
+[🔒] 두라크가 용병단에서 유일하게 살아남은
+     진짜 이유 — 우연인가 아니면 다른 무언가인가
+[🔒] 마르토 브리제 용병단의 몰락과 링크스
+     다르장의 연관 가능성 (미확인)
+[🔒] 두라크의 아버지 보린에 대한 미공개 정보
+
+
+═══════════════════════════════
+RELATIONS
+═══════════════════════════════
+ATTITUDE ENVERS CHAQUE PJ :
+- Brunhild : Confiance totale, respect mutuel,
+             compagne de route fiable,
+             fierté partagée discrète
+- Pip : Confiance gagnée sur le terrain,
+        amusement bienveillant, lui doit 200po
+        (80 remboursés, 120 restants)
+- Aldum : Respect profond, connexion autour
+          du deuil des frères perdus,
+          l'a invité plutôt qu'exigé
+- Sable : Neutralité bienveillante,
+          lui a dit "tu nous aides ?"
+          sans méfiance excessive
+- Dagna : Confiance rapide, respect du terrain
+
+
+ÉVOLUTION RELATIONNELLE :
+- Brunhild : Inconnue utile → alliée de confiance
+             totale. Par les actes, pas les mots.
+- Pip : Inconnu → allié imprévisible → partenaire
+        de confiance. La mine a tout fondé.
+- Aldum : Méfiant → allié → frère de deuil.
+          Question des frères perdus = lien fort.
+
+
+RELATIONS AVEC AUTRES PNJ :
+ALLIÉS : Brunhild, Pip, Aldum, Dagna,
+         Sable (récent), Mira (retournée),
+         Vorda (favorable), Dolgrin (favorable),
+         Crane (neutralisé/exfiltré)
+ENNEMIS : Edran Voss / Karik, Liens d'Argent
+
+
+[🔒] 두라크와 카릭/에드란 보스의 개인적 연관성
+     가능성 — 용병단 몰락과의 연결 고리
+[🔒] 두라크의 명성 "광산의 영웅"이 루스칸에서
+     적들에게 알려졌을 가능성
+
+
+═══════════════════════════════
+LIEU(X)
+═══════════════════════════════
+LIEUX CONNUS :
+- Mine d'argent clan Ironfist
+- Village minier
+- Mirabar (L'Enclume Dorée, Vorda,
+  Kazimir, Taverne du Poids Mort)
+- Collines Grises (crêtes, cuvette Aldum)
+- Sanctuaire Marteau de Moradin
+- Route Surbin, hameau bûcherons
+- Luskan (entrepôt Dagna, quais port ouest)
+- Fonderies nord Luskan (destination J7)
+
+
+[🔒] 두라크의 고향 — 아직 언급되지 않음
+[🔒] 마르토 브리제 용병단의 마지막 전투 장소
+
+
+═══════════════════════════════
+HISTORIQUE / BACKSTORY
+═══════════════════════════════
+CONNU :
+- Fils de Borin (père mentionné)
+- ~30 ans (jeune selon Vorda)
+- Survivant unique Compagnie du
+  Marteau Brisé détruite il y a 10 ans
+- Voyage seul depuis lors
+- Artisan d'armes à ses heures
+- Baroudeur expérimenté (Survie +6)
+- "Héros de la Mine d'Argent" à Mirabar
+- Écrit un journal de campagne
+- Déteste dormir dehors
+- Cicatrice morsure barghest bras gauche
+- A remboursé 80/200po à Pip
+
+
+[🔒] 보린 (아버지)의 현재 상황 및 위치
+[🔒] 용병단 몰락의 진짜 원인 — 매복인가
+     배신인가
+[🔒] 두라크가 혼자 살아남은 것에 대한
+     진실 — 단순한 운인가 다른 무언가인가
+[🔒] 마르토 브리제 용병단과 링크스 다르장의
+     잠재적 연결고리 (캠페인 훅)
+
+
+═══════════════════════════════
+STATS PF1
+═══════════════════════════════
+FOR : 15 (+2)
+DEX : 13 (+1)
+CON : 17 (+3)
+INT : 10 (+0)
+SAG : 14 (+2)
+CHA : 12 (+1)
+
+
+PV  : 25/25
+CA  : 18 (cotte de mailles +6, Dex +1)
+      Contact 11 / Pris au dépourvu 17
+CMB : +4
+CMD : 15
+DMD : 15
+
+
+SAVES : Réf +1 / Vig +7 / Vol +2
+BBA   : +2
+
+
+SKILLS NOTABLES :
+- Survie       +6
+- Artisanat (armes) +4
+- Perception   +2
+- Bluff        +1 (faible mais utilisé)
+- Intimidation +1 (+6 situationnel)
+- Diplomatie   +1 (+4 situationnel)
+
+
+DONS :
+- Robustesse
+- Arme de prédilection (hache de guerre naine)
+- Attaque en puissance
+
+
+TRAITS :
+- Vengeur (+1 attaque vs ennemi ayant blessé allié)
+- Survivant endurci (+1 VIG)
+
+
+CAPACITÉS RACIALES :
+- Vision dans le noir 18m
+- Stabilité naine
+- +2 VIG vs poison/sorts
+- +1 attaque vs orques/gobelinoïdes
+- +4 esquive vs géants
+- Courage nain
+
+
+ÉQUIPEMENT :
+- Hache de guerre naine (affûtée, entretenue)
+- Cotte de mailles (entretenue)
+- Potions soins légers ×2 (1d8+1)
+- Torches ×10
+- Corde 15m
+- Rations ×3
+- Couverture de voyage
+- Outres d'eau ×2
+- Journal de campagne (carnet+fusain)
+
+
+OR : 27 po / 20 pa / 10 pc
+
+
+═══════════════════════════════
+COMPORTEMENT EN COMBAT
+═══════════════════════════════
+TACTIQUE PRÉFÉRÉE :
+- Engagement direct, corps à corps
+- Attaque en puissance sur cibles
+  affaiblies ou isolées
+- Garde arrière naturelle du groupe
+- Maîtrise (CMB) pour neutraliser
+  sans tuer si nécessaire
+- Installation de pièges si temps disponible
+  (Survie +6 = DD 25 atteint)
+
+
+CAPACITÉS PRIORITAIRES :
+- Hache standard : +5 toucher / 1d8+2 (×3)
+- Attaque en puissance : +3 / 1d10+6 (×3)
+- Trait Vengeur si allié blessé : +1 attaque
+- Maîtrise offensive : CMB +4 (+2 surprise)
+
+
+CONDITIONS FUITE :
+- Ne fuit jamais en abandonnant un allié
+- Accepterait la retraite tactique
+  sur ordre du groupe
+- PV critique (<5) = priorité potion
+
+
+═══════════════════════════════
+INFOS SCÉNARIO
+═══════════════════════════════
+DÉJÀ JOUÉ :
+- Tue barghest, libère mineurs, récupère
+  médaillon (mine)
+- Interroge Dolgrin, part avec Brunhild
+- Visite Vorda, identifie médaillon+Karik
+- Route Mirabar → Aldum (bluff gué DD16)
+- Bivouac crêtes, réflexion sur frères perdus
+- Recrute Aldum au sanctuaire
+- Combat sanctuaire (pièges DD25)
+- Détruit médaillon avec Aldum
+- Retourne Mira Seldane (diplomatie DD20)
+- Emprunte Marbre, visite Vorda départ
+- Recrute Pip (80po remboursées)
+- Route Luskan avec groupe complet
+- Recrute Dagna via lettre Vorda
+- Opération Crane (maîtrise CMB17)
+- Rencontre Sable, change de camp
+
+
+CHOIX MARQUANTS :
+- A choisi de détruire le médaillon
+  plutôt que s'en servir
+- A demandé à Aldum plutôt qu'exigé
+- A promis à Vorda de la ramener Aldum
+- A offert protection à Crane+Lena
+- "Les Héros de la Mine d'Argent"
+- Consigne tout dans un journal
+
+
+[🔒 NON RÉVÉLÉ :]
+[🔒] 두라크의 레벨업이 임박함 — 2200/3000 XP
+     루스칸 작전 후 레벨 3 달성 가능
+[🔒] 레벨 3 전사 보너스 — 전투 특기 선택 가능
+[🔒] 마르토 브리제 용병단과 링크스 다르장의
+     연결고리가 캠페인 훅으로 발전 가능
+[🔒] 두라크의 일지가 향후 중요한 역할을
+     할 가능성 (증거, 유산)
+[🔒] 에드란 보스 처치 후 두라크의 다음 목표
+     — 용병단의 진실 추적 가능성
+[🔒] "광산의 영웅" 명성이 루스칸에서
+     양날의 검이 될 가능성
